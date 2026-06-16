@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TEJimporter.Biz/TEJimporter.Biz.csproj" Id="25851b2f-9263-49b9-802b-5686a86aef39" />
+  <Project Path="TEJimporter.Tests/TEJimporter.Tests.csproj" />
+  <Project Path="TEJimporter/TEJimporter.csproj" />
+</Solution>
