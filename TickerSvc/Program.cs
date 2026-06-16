@@ -28,7 +28,7 @@ builder.Services.AddSerilog((services, lc) => lc
 // 作為服務啟動故障的安全網。
 builder.Services.AddWindowsService(options =>
 {
-    options.ServiceName = "TEJ Importer";
+    options.ServiceName = "TickerSvc";
 });
 
 // 傳輸設定(公開)綁定 appsettings 的 DataFeed 區段
