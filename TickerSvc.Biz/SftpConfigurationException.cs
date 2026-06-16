@@ -1,4 +1,4 @@
-namespace TEJimporter.Biz;
+namespace TickerSvc.Biz;
 
 /// <summary>
 /// SFTP 連線設定取得失敗(機敏檔載入/解析失敗,例如 <c>SecretBox.Unbox</c> 回傳 null)。

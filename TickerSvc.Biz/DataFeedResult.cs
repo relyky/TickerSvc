@@ -1,4 +1,4 @@
-namespace TEJimporter.Biz;
+namespace TickerSvc.Biz;
 
 /// <summary>
 /// 一次 SFTP 傳檔作業的結果統計。

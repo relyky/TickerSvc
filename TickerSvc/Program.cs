@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Builder;
 using Serilog;
-using TEJimporter.Biz;
+using TickerSvc.Biz;
 using TickerQ.Dashboard.DependencyInjection;
 using TickerQ.DependencyInjection;
 using TickerQ.Utilities;

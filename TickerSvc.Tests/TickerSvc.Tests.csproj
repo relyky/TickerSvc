@@ -23,12 +23,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\TEJimporter\TEJimporter.csproj" />
+    <ProjectReference Include="..\TickerSvc\TickerSvc.csproj" />
   </ItemGroup>
 
   <ItemGroup>
     <!-- SecretBox.Unbox 於執行期讀 appsecret.json,連結同一檔到測試輸出目錄 -->
-    <None Include="..\TEJimporter\appsecret.json" Link="appsecret.json">
+    <None Include="..\TickerSvc\appsecret.json" Link="appsecret.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>

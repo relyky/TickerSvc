@@ -1,7 +1,7 @@
-using TEJimporter.Biz;
-using static TEJimporter.Biz.DataFeedBroker;
+using TickerSvc.Biz;
+using static TickerSvc.Biz.DataFeedBroker;
 
-namespace TEJimporter.Tests;
+namespace TickerSvc.Tests;
 
 /// <summary>
 /// DataFeedBroker.EvaluateHostKey 的純函式測試(主機金鑰 SHA256 指紋比對)。不需 SFTP server。

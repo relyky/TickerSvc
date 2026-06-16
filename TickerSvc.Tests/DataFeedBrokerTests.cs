@@ -2,9 +2,9 @@ using System.Text;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using Renci.SshNet;
-using TEJimporter.Biz;
+using TickerSvc.Biz;
 
-namespace TEJimporter.Tests;
+namespace TickerSvc.Tests;
 
 /// <summary>
 /// DataFeedBroker.RunAsync 的整合測試,需本機測試 SFTP server 執行中

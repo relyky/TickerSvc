@@ -1,6 +1,6 @@
-using TEJimporter.Biz;
+using TickerSvc.Biz;
 
-namespace TEJimporter.Tests;
+namespace TickerSvc.Tests;
 
 /// <summary>
 /// DataFeedBroker 的「_del 主檔名優先」純函式排序測試。不需 SFTP server。

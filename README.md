@@ -16,11 +16,11 @@ Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
 # 使用 `sc.exe` 部署成 windows service 
 ```bash
 # 必需是系統管理員權限
-> sc create TEJimporter binPath= "D:\SVN_NOM_IRRIS\TEJ_data_feed\_publish\TEJimporter.exe" start= auto displayname= "TEJ Importer(test)"
-> sc description TEJimporter "負責 TEJ 資料傳遞，交付給 FileAgent 送入 IRRIS 使用。"
-> sc start TEJimporter
-> sc stop TEJimporter
-> sc delete TEJimporter
+> sc create TickerSvc binPath= "D:\SVN_NOM_IRRIS\TickerSvc\_publish\TickerSvc.exe" start= auto displayname= "Ticker Service"
+> sc description TickerSvc "負責 TEJ 資料傳遞，交付給 FileAgent 送入 IRRIS 使用。"
+> sc start TickerSvc
+> sc stop TickerSvc
+> sc delete TickerSvc
 ```
 
 ------

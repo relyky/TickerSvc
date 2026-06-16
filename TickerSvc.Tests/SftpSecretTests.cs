@@ -1,7 +1,7 @@
-using TEJimporter.Biz;
+using TickerSvc.Biz;
 using Vista.DbPanda;
 
-namespace TEJimporter.Tests;
+namespace TickerSvc.Tests;
 
 /// <summary>
 /// 驗證 SecretBox.Unbox 能把 appsecret 解開成 SftpConnectionOptions。

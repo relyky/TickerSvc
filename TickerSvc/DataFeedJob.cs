@@ -1,7 +1,7 @@
-using TEJimporter.Biz;
+using TickerSvc.Biz;
 using TickerQ.Utilities.Base;
 
-namespace TEJimporter;
+namespace TickerSvc;
 
 public class DataFeedJob(ILogger<DataFeedJob> logger, DataFeedBroker broker)
 {

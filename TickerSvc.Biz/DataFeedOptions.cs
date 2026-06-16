@@ -1,4 +1,4 @@
-namespace TEJimporter.Biz;
+namespace TickerSvc.Biz;
 
 /// <summary>
 /// 資料匯入傳輸設定(公開,對應 appsettings.json 的 DataFeed 區段,維運可調整)。

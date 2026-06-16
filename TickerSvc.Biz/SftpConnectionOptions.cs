@@ -1,4 +1,4 @@
-namespace TEJimporter.Biz;
+namespace TickerSvc.Biz;
 
 /// <summary>
 /// SFTP 連線設定(機敏)。由 appsecret.json 反序列化而來,欄位對齊該檔。

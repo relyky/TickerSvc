@@ -5,7 +5,7 @@ using Renci.SshNet.Common;
 using Renci.SshNet.Sftp;
 using Vista.DbPanda;
 
-namespace TEJimporter.Biz;
+namespace TickerSvc.Biz;
 
 /// <summary>
 /// 負責 SFTP 傳檔完整流程:從遠端來源目錄下載檔案到本機,

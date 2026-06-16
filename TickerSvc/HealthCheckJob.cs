@@ -1,6 +1,6 @@
 using TickerQ.Utilities.Base;
 
-namespace TEJimporter;
+namespace TickerSvc;
 
 public class HealthCheckJob(ILogger<HealthCheckJob> logger)
 {
